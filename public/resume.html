@@ -32,13 +32,13 @@
     .strong { font-weight:700; }
     .italic { font-style:italic; }
     p { margin:0 0 7px; }
-    ul { margin:5px 0 5px 9px; padding:0; }
+    ul { margin:5px 0 5px 16px; padding:0; }
     li { margin:0 0 4px; padding:0; line-height:1.11; }
     .edu-line { margin-bottom:7px; }
-    .job,.project { margin-bottom:5px; }
+    .job,.project { margin-bottom:11px; }
     .job .row,.project .row { margin-bottom:5px; }
     .research-title { font-weight:700; }
-    .honors-list { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); column-gap:32px; row-gap:5px; margin:0 0 0 14px; padding:0; }
+    .honors-list { display:grid; grid-template-columns:repeat(3,auto); column-gap:32px; row-gap:5px; margin:0 0 0 14px; padding:0; }
     .honors-list li { margin:0; }
     @media screen and (max-width:8.75in) {
       .page { width:calc(100% - 24px); min-height:auto; margin:12px auto; padding:24px clamp(18px,5vw,36px) 28px; }
@@ -69,10 +69,10 @@
       .section { margin-top:12px; }
       .section-title { margin-bottom:7px; padding-bottom:4px; font-size:11.4pt; line-height:1.02; }
       p { margin-bottom:7px; }
-      ul { margin-top:5px; margin-bottom:5px; margin-left:9px; }
+      ul { margin-top:5px; margin-bottom:5px; margin-left:16px; }
       li { margin-bottom:4px; line-height:1.11; }
       .edu-line { margin-bottom:7px; }
-      .job,.project { margin-bottom:5px; break-inside:avoid; }
+      .job,.project { margin-bottom:11px; break-inside:avoid; }
       .job .row,.project .row { margin-bottom:5px; }
       .section-title,.row { break-after:avoid; }
       a { color:var(--ink); }
@@ -87,98 +87,93 @@
   <main class="page">
     <h1>Siddharth Sharma Gunti</h1>
     <div class="contact">
+      <a href="tel:+14847169530">(484) 716-9530</a> |
       <a href="mailto:sid.gunti2026@gmail.com">sid.gunti2026@gmail.com</a> |
-      <a href="https://www.linkedin.com/in/sgunti" target="_blank" rel="noreferrer">LinkedIn</a> |
-      <a href="https://guntisid.com">guntisid.com</a> | (484) 716-9530 | West Lafayette, IN
+      <a href="https://www.linkedin.com/in/sgunti" target="_blank" rel="noreferrer">linkedin.com/in/sgunti</a> |
+      <a href="https://github.com/guntisid2007" target="_blank" rel="noreferrer">github.com/guntisid2007</a> |
+      <a href="https://guntisid.com">guntisid.com</a>
     </div>
-    <!-- Profile removed; education intentionally starts the résumé body -->
     <section class="section">
       <h2 class="section-title">EDUCATION</h2>
-      <!-- High school removed; Purdue-only education section -->
-      <div class="row edu-line"><div class="left"><span class="strong">Purdue University</span> - <span class="italic">B.S. Computer Engineering</span> | West Lafayette, IN</div><div class="date">Expected May 2029</div></div>
+      <div class="row edu-line"><div class="left"><span class="strong">Purdue University</span> — <span class="italic">B.S. Computer Engineering</span> | West Lafayette, IN</div><div class="date">Expected May 2029</div></div>
+      <p><span class="strong">Coursework:</span> Multivariable Calculus, C Programming, Ordinary Differential Equations</p>
     </section>
     <section class="section">
       <h2 class="section-title">TECHNICAL SKILLS</h2>
       <p><span class="strong">Languages:</span> C++, Python, Java, TypeScript, JavaScript</p>
-      <p><span class="strong">Frameworks &amp; Platforms:</span> React Native, Expo, Firebase, Firestore</p>
-      <p><span class="strong">Developer Tools:</span> Git, GitHub, Jest, Firebase Emulator</p>
-      <p><span class="strong">Data &amp; Analysis:</span> Pandas, Matplotlib, Linear Regression</p>
+      <p><span class="strong">Frameworks:</span> React, React Native, Expo, Node.js, Firebase (Firestore, Auth, Storage, Cloud Functions)</p>
+      <p><span class="strong">Tools:</span> Git, GitHub, Jest, Firebase Emulator, Pandas, Matplotlib, Claude Code, Codex</p>
     </section>
     <section class="section">
       <h2 class="section-title">EXPERIENCE</h2>
       <div class="job">
-        <div class="row"><div class="left"><span class="italic">Full-Stack Engineer</span> — <a class="strong" href="https://www.ridekova.com/" target="_blank" rel="noreferrer">KOVA</a> | Purdue University</div><div class="date">September 2026 – Present</div></div>
+        <div class="row"><div class="left"><span class="italic">Full-Stack Engineer</span> — <a class="strong" href="https://www.ridekova.com/" target="_blank" rel="noreferrer">KOVA</a> | Purdue University</div><div class="date">Sep 2026 – Present</div></div>
         <ul>
-          <li>Develop production features for a campus transportation platform using TypeScript, React Native, Expo, Firebase, and Firestore.</li>
-          <li>Implement backend data-integrity workflows, including stale-offer invalidation, request-edit handling, and notification deduplication.</li>
-          <li>Build automated Jest and Firebase Emulator tests covering UI behavior, backend transactions, and Firestore security rules.</li>
-          <li>Collaborate through GitHub pull requests, code reviews, debugging, and integration testing across a shared codebase.</li>
+          <li>Merged 91 pull requests in three months on a campus rideshare app with 1,000+ iOS and Android downloads.</li>
+          <li>Built the on-demand ride engine on Firebase (Node.js), using transactions so two drivers can’t claim the same request, plus nearby-driver dispatch and timeouts.</li>
+          <li>Built live rides with location sharing, a safety toolkit, in-chat ride offers, and driver ratings.</li>
+          <li>Fixed security audit findings in admin access and data privacy; built fault-tolerant account deletion.</li>
+          <li>Stabilized the Jest suites and added tests for sign-in, navigation, notifications, and offline states.</li>
         </ul>
       </div>
       <div class="job">
-        <div class="row"><div class="left"><span class="italic">Digital Media &amp; Website Manager</span> - <span class="strong">The Station Food Market</span> | West Lafayette, IN</div><div class="date">Aug 2026-Present</div></div>
+        <div class="row"><div class="left"><span class="italic">Co-Founder and Software Engineer</span> — <a class="strong" href="https://wiresharks.tech/" target="_blank" rel="noreferrer">Wiresharks</a></div><div class="date">Sep 2026 – Present</div></div>
         <ul>
-          <li>Improved and maintained the restaurant’s website, updating menu listings, product details, promotions, and links to online ordering.</li>
-          <li>Created and managed Instagram content that generated 224K+ views from 43K+ viewers in 90 days, with 75% of views coming from non-followers.</li>
+          <li>Co-develop Raptor, an autonomous security agent that finds and validates vulnerabilities in authorized code repositories, then proposes fixes.</li>
+          <li>Build the agent harness and workflows for repository analysis, tool execution, and automated security reviews.</li>
         </ul>
       </div>
       <div class="job">
-        <div class="row"><div class="left"><span class="italic">Engineering Research Intern</span> - <span class="strong">Research Support India, Inc.</span> | Hosur, India</div><div class="date">Summer 2025</div></div>
+        <div class="row"><div class="left"><span class="italic">Digital Media and Website Manager</span> — <span class="strong">The Station Food Market</span> | West Lafayette, IN</div><div class="date">Aug 2026 – Present</div></div>
         <ul>
-          <li>Analyzed alkaline electrolyzer operating data using Python, Pandas, and linear regression to characterize voltage, current, and power trends.</li>
-          <li>Produced Matplotlib visualizations and a 20-page technical report reviewed by engineers.</li>
+          <li>Created Instagram content that drew 224K+ views from 43K+ viewers in 90 days (75% from non-followers).</li>
         </ul>
       </div>
       <div class="job">
-        <div class="row"><div class="left"><span class="italic">Captain, Build Lead &amp; Treasurer</span> - <span class="strong">VEX Robotics - Team 3327C</span> | Royersford, PA</div><div class="date">Sep 2022-Mar 2026</div></div>
+        <div class="row"><div class="left"><span class="italic">Engineering Research Intern</span> — <span class="strong">Research Support India, Inc.</span> | Hosur, India</div><div class="date">Summer 2025</div></div>
+        <ul>
+          <li>Analyzed alkaline electrolyzer voltage, current, and power trends with Python, Pandas, and linear regression.</li>
+          <li>Wrote a 20-page technical report with Matplotlib visualizations, reviewed by engineers.</li>
+        </ul>
+      </div>
+    </section>
+    <section class="section">
+      <h2 class="section-title">PROJECTS AND LEADERSHIP</h2>
+      <div class="project">
+        <div class="row"><div class="left"><span class="italic">Full-Stack and Infrastructure Developer</span> — <a class="strong" href="https://devpost.com/software/everyway" target="_blank" rel="noreferrer">EveryWay</a> | Four-person team</div><div class="date">HackGT 13</div></div>
+        <ul>
+          <li>Co-built a live digital twin that senses blocked paths and reroutes people by accessibility need in real time.</li>
+          <li>Worked full stack, deployed to production on Vercel, and set up MongoDB Atlas, Tiger Data, and Gemini API.</li>
+          <li>Integrated Solana devnet wallets to support rewards for community-verified path conditions.</li>
+        </ul>
+      </div>
+      <div class="project">
+        <div class="row"><div class="left"><span class="italic">Researcher and Co-Developer</span> — <span class="strong">Fiber-Optic Tethered Drone</span> | Purdue University</div><div class="date">Sep 2026 – Present</div></div>
+        <ul>
+          <li>Develop the communications architecture for a modular drone that sends commands and data over a fiber-optic tether instead of conventional radio.</li>
+          <li>Evaluate hardware components and investigate uses in infrastructure inspection and disaster response.</li>
+        </ul>
+      </div>
+      <div class="project">
+        <div class="row"><div class="left"><span class="italic">Captain, Build Lead, and Treasurer</span> — <span class="strong">VEX Robotics Team 3327C</span> | Royersford, PA</div><div class="date">Sep 2022 – Mar 2026</div></div>
         <ul>
           <li>Led a six-person team through robot design, construction, testing, and competition strategy.</li>
-          <li>Redesigned drivetrain spacing and wheel layout to address mechanical failures and improve robot mobility.</li>
-          <li>Integrated a pneumatic clamp to grip and secure game objects during competition.</li>
+          <li>Redesigned the drivetrain to address mechanical failures; added a pneumatic clamp to grip game objects.</li>
+        </ul>
+      </div>
+      <div class="project">
+        <div class="row"><div class="left"><span class="italic">Project Lead</span> — <span class="strong">Eagle Scout Service Project</span></div></div>
+        <ul>
+          <li>Led 20+ volunteers on a $500+ budget to refurbish 13 benches and build a public information kiosk.</li>
         </ul>
       </div>
     </section>
     <section class="section">
-      <h2 class="section-title">SELECTED PROJECTS &amp; RESEARCH</h2>
-      <!-- Project headers use role first, matching the Experience section -->
-      <div class="project">
-        <div class="row"><div class="left"><span class="italic">Researcher / Co-Developer</span> — <span class="strong">Fiber-Optic Tethered Drone</span> | Purdue University</div><div class="date">September 2026 – Present</div></div>
-        <ul>
-          <li>Research a modular drone platform designed for command and data transmission over a fiber-optic tether without conventional radio links.</li>
-          <li>Evaluate hardware components and develop the communications architecture for reliable command and data transfer.</li>
-          <li>Investigate applications in infrastructure inspection, underground environments, and disaster response.</li>
-        </ul>
-      </div>
-      <div class="project">
-        <div class="row"><div class="left"><span class="italic">Co-Founder &amp; Software Engineer</span> — <a class="strong" href="https://wiresharks.tech/" target="_blank" rel="noreferrer">Wiresharks</a></div><div class="date">September 2026 – Present</div></div>
-        <ul>
-          <li>Co-develop Raptor, an autonomous cybersecurity agent that identifies, validates, and proposes fixes for vulnerabilities in authorized code repositories.</li>
-          <li>Develop the agent harness and supporting workflows for repository analysis, tool execution, and automated security reviews.</li>
-          <li>Contribute across the software stack, including agent integration, product development, and deployment infrastructure.</li>
-        </ul>
-      </div>
-      <div class="project">
-        <div class="row"><div class="left"><span class="italic">Project Lead</span> - <span class="strong">Eagle Scout Service Project</span></div></div>
-        <ul>
-          <li>Led 20+ volunteers to refurbish 13 benches and build a public information kiosk.</li>
-          <li>Managed a $500+ budget and volunteer logistics from planning through execution.</li>
-        </ul>
-      </div>
-      <div class="project">
-        <div class="row"><div class="left"><span class="italic">Developer</span> - <span class="strong">Java Swing Idle Game</span></div></div>
-        <ul>
-          <li>Built an object-oriented game with upgrade systems, timers, progression, and large-number math.</li>
-        </ul>
-      </div>
-    </section>
-    <section class="section">
-      <h2 class="section-title">SELECTED HONORS</h2>
+      <h2 class="section-title">HONORS</h2>
       <ul class="honors-list">
-        <li><span class="strong">HackGT 13.0:</span> 90th Percentile Overall</li>
-        <li>Eagle Scout</li>
+        <li>HackGT 13, top 10% overall</li>
         <li>State-Level VEX Design Award</li>
         <li>AP Scholar with Distinction</li>
-        <li>PSAT/NMSQT Commended Student</li>
       </ul>
     </section>
   </main>
