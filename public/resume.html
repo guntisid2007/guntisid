@@ -20,7 +20,7 @@
     .screen-actions { display:flex; width:min(8.5in,calc(100% - 24px)); justify-content:space-between; align-items:center; gap:12px; margin:18px auto -10px; font-size:9pt; }
     .screen-actions a,.screen-actions button { min-height:36px; border:1px solid #b9b9b5; padding:8px 12px; background:#fff; color:var(--ink); font:inherit; cursor:pointer; text-decoration:none; }
     .screen-actions a:hover,.screen-actions button:hover { border-color:var(--ink); }
-    .page { width:8.5in; min-height:11in; margin:24px auto; padding:.30in .4in .24in; background:var(--paper); box-shadow:0 16px 44px rgb(20 20 18 / 12%),0 2px 8px rgb(20 20 18 / 8%); }
+    .page { width:8.5in; min-height:11in; margin:24px auto; padding:.4in .55in .35in; background:var(--paper); box-shadow:0 16px 44px rgb(20 20 18 / 12%),0 2px 8px rgb(20 20 18 / 8%); }
     h1 { margin:0; text-align:center; font-size:21.5pt; line-height:1.02; font-weight:700; letter-spacing:-.02em; }
     .contact { margin:5px 0 15px; text-align:center; font-size:8.2pt; line-height:1.24; }
     .contact a { white-space:nowrap; }
@@ -38,8 +38,6 @@
     .job,.project { margin-bottom:11px; }
     .job .row,.project .row { margin-bottom:5px; }
     .research-title { font-weight:700; }
-    .honors-list { display:grid; grid-template-columns:repeat(3,auto); column-gap:32px; row-gap:5px; margin:0 0 0 14px; padding:0; }
-    .honors-list li { margin:0; }
     @media screen and (max-width:8.75in) {
       .page { width:calc(100% - 24px); min-height:auto; margin:12px auto; padding:24px clamp(18px,5vw,36px) 28px; }
       .screen-actions { margin-top:12px; }
@@ -57,13 +55,12 @@
       ul { margin-left:18px; }
       li { margin-bottom:4px; }
       .job,.project { margin-bottom:10px; }
-      .honors-list { grid-template-columns:1fr; }
     }
     @media print {
       html,body { background:#fff; }
       body { font-size:10pt; line-height:1.12; }
       .screen-actions { display:none; }
-      .page { width:8.5in; height:11in; min-height:0; margin:0; padding:.30in .4in .24in; overflow:hidden; box-shadow:none; }
+      .page { width:8.5in; height:11in; min-height:0; margin:0; padding:.4in .55in .35in; overflow:hidden; box-shadow:none; }
       h1 { font-size:21.5pt; line-height:1.02; }
       .contact { margin:5px 0 15px; font-size:8.2pt; line-height:1.24; }
       .section { margin-top:12px; }
@@ -170,11 +167,7 @@
     </section>
     <section class="section">
       <h2 class="section-title">HONORS</h2>
-      <ul class="honors-list">
-        <li>HackGT 13, top 10% overall</li>
-        <li>State-Level VEX Design Award</li>
-        <li>AP Scholar with Distinction</li>
-      </ul>
+      <p>HackGT 13, top 10% overall | State-Level VEX Design Award | AP Scholar with Distinction</p>
     </section>
   </main>
 </body>
